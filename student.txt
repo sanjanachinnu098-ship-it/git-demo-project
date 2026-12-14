@@ -1,3 +1,2 @@
 Student Management System
 Add student details
-Add student marks
